@@ -1,1 +1,5 @@
-[Intro](https://github.com/dlubawy/ECE287_Project/wiki#intro)
+* [Intro](https://github.com/dlubawy/ECE287_Project/wiki#intro)
+* [Design](https://github.com/dlubawy/ECE287_Project/wiki#design)
+* [Conclusion](https://github.com/dlubawy/ECE287_Project/wiki#conclusion)
+* [Demo](https://github.com/dlubawy/ECE287_Project/wiki#demo)
+* [Citation](https://github.com/dlubawy/ECE287_Project/wiki#citation)
