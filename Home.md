@@ -15,3 +15,6 @@ This project had us learn about sound and the way it works on hardware. It taugh
 ## Demo
 ### Coming Soon
 ***
+## Citation
+[http://people.ece.cornell.edu/land/courses/ece5760/DE2/index.html](http://people.ece.cornell.edu/land/courses/ece5760/DE2/index.html)
+***
