@@ -1,5 +1,5 @@
 # ECE287 Final Project Wiki
-### Andrew Lubawy & Daniel Balch
+By: Andrew Lubawy & Daniel Balch
 ## Intro
 We came into this project looking to design a synthesizer on a DE2-115 Altera FPGA. The main problem we faced was not knowing exactly how to produce sound. We didn't have any previous knowledge on working with a DAC/ADC or an audio controller. This would be our biggest problem to overcome.
 ***
