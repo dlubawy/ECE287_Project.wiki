@@ -13,7 +13,7 @@ This is the wave used in the table.
 This project had us learn about sound and the way it works on hardware. It taught us how to approach a design from a point of view where we had little initial knowledge. There are things we would have liked to implement if given more time such as .wav file reading from memory and keyboard implementation for more functional usability. Overall, this project helped us greatly to understand Verilog better and was an enlightening experience.
 ***
 ## Demo
-### Coming Soon
+[Demo - Link](https://youtu.be/mp06VZpcjIc)
 ***
 ## Citation
 [http://people.ece.cornell.edu/land/courses/ece5760/DE2/index.html](http://people.ece.cornell.edu/land/courses/ece5760/DE2/index.html)
